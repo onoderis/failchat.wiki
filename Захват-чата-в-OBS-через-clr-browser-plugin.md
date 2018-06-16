@@ -25,22 +25,6 @@
 ### Дополнительно
 Во вкладке CSS можно изменять внешний вид чата, добавляя свои стили
 
-**Сделать фон прозрачным:**
-```css
-body {
-  background-color: transparent;
-}
-```
-
-**Изменить цвет фона**  
-```css
-body {
-  background-color: #F5A2A5;
-}
-```
-Цвет можете выбрать, например, здесь [http://www.colorpicker.com](http://www.colorpicker.com) (значение сверху)
-
-
 **Изменить размер шрифта**
 ```css
 .message span {
