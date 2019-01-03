@@ -19,7 +19,7 @@
 
 
 ## 4. Готово! 
-![](https://i.imgur.com/MirGLNT.png)
+![](https://i.imgur.com/jCmATVy.png)
 
 
 ## Примечания
