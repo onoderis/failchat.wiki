@@ -25,4 +25,4 @@
 ## Примечания
 - При обновлении failchat'а перенастройка плагина не требуется.  
 - Чат, захваченный таким способом будет работать даже если приложение failchat'а запущено без интерфейса (`failchat-no-gui.bat`).
-- Если с короткой ссылкой (пример: `http://localhost:10880/chat/funstream`) ничего не отображается, попробуйте использовать полную ссылку до html файла (пример: `http://localhost:10880/resources/funstream/funstream.html`).
+- Если с короткой ссылкой (пример: `http://localhost:10880/chat/funstream`) ничего не отображается и не пишет "failchat disconnected", попробуйте использовать полную ссылку до html файла (пример: `http://localhost:10880/resources/funstream/funstream.html`).
