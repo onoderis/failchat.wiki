@@ -24,6 +24,7 @@
 
 
 ## Примечания
+- Перед запуском OBS'а запустите failchat. Немного подробнее эта проблема описана в [Известные проблемы](https://github.com/onoderis/failchat/wiki/%D0%98%D0%B7%D0%B2%D0%B5%D1%81%D1%82%D0%BD%D1%8B%D0%B5-%D0%BF%D1%80%D0%BE%D0%B1%D0%BB%D0%B5%D0%BC%D1%8B)
 - При обновлении failchat'а перенастройка плагина не требуется.  
 - Чат, захваченный таким способом будет работать даже если приложение failchat'а запущено без интерфейса (`failchat-no-gui.bat`).
 - Если с короткой ссылкой (пример: `http://localhost:10880/chat/funstream`) ничего не отображается и не пишет "failchat disconnected", попробуйте использовать полную ссылку до html страницы (пример: `http://localhost:10880/resources/funstream/funstream.html`).
